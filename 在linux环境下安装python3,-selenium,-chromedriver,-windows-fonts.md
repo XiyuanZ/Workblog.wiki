@@ -2,7 +2,7 @@
 
 # python3
 
-> Docker Hub上提供Python官方镜像, 但Selenium不支持PPC64LE架构
+> Docker Hub上提供python官方镜像, 但selenium不支持PPC64LE架构
 
 `docker pull python`
 
