@@ -1,4 +1,4 @@
-在linux环境下安装python3, selenium, chromedriver, windows fonts
+Selenium不支持Power Arch ppc64le
 
 ***
 
