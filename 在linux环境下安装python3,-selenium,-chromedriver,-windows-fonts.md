@@ -1,77 +1,60 @@
-Selenium不支持Power Arch ppc64le
-
 ***
 
-# Python3
-> docker hub提供python official image, 但selenium不支持ppc64le
+# python3
+
+> Docker Hub上提供Python官方镜像, 但Selenium不支持PPC64LE架构
 
 `docker pull python`
 
-> 在ubuntu环境下安装python3
+> 在ubuntu 18.04环境下安装python3
 
-`uname -a`
+`~: uname -a`
 
-Linux fw_build 4.15.0-55-generic #60-Ubuntu SMP Tue Jul 2 18:22:20 UTC 2019 x86_64 x86_64 x86_64 GNU/Linux
+`Linux fw_build 4.15.0-55-generic #60-Ubuntu SMP Tue Jul 2 18:22:20 UTC 2019 x86_64 x86_64 x86_64 GNU/Linux`
 
 > prerequisite
 
-`sudo apt-get install build-essential checkinstall`
+`~: sudo apt-get install build-essential checkinstall`
 
-`sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev`
+`~: sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev`
 
-> DO NOT delete python2
+> 不需要删除python2
 
-`python --version (or python -V)`
+`~: python --version (or python -V)`
 
-Python 2.7.17
+`Python 2.7.17`
 
-`python3 --version (or python3 -V)`
+`~: python3 --version (or python3 -V)`
 
-Python 3.6.9
+`Python 3.6.9`
 
-# Selenium
+# selenium
 
 > install pip3
 
-`sudo apt-get update && apt-get upgrade`
+`~: sudo apt-get update && apt-get upgrade`
 
-`sudo apt-get install python3-pip`
+`~: sudo apt-get install python3-pip`
 
-`pip3 --version`
+`~: pip3 --version`
 
-pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
+`pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)`
 
 > install selenium
 
-`pip3 install selenium`
+`~: pip3 install selenium`
 
-Collecting selenium
+# chromedriver
 
-  Using cached 
+# windows fonts
 
-https://files.pythonhosted.org/packages/80/d6/4294f0b4bce4de0abf13e17190289f9d0613b0a44e5dd6a7f5ca98459853/selenium-3.141.0-py2.py3-none-any.whl
-
-Collecting urllib3 (from selenium)
-
-  Using cached 
-
-https://files.pythonhosted.org/packages/e8/74/6e4f91745020f967d09332bb2b8b9b10090957334692eb88ea4afe91b77f/urllib3-1.25.8-py2.py3-none-any.whl
-
-Installing collected packages: urllib3, selenium
-
-Successfully installed selenium-3.141.0 urllib3-1.25.8
-
-# ChromeDriver
-
-# Windows Fonts
-
-> chrome中文显示方框，需要在系统上安装中文字体
+> 浏览器中中文显示方框，需要在系统上安装中文字体
 
 `cd /usr/share/fonts/truetype/`
 
 `sudo mkdir windows-fonts`
 
-copy from windows C:\Windows\Fonts to linux /usr/share/fonts/truetype/windows-fonts
+> 从windows`C:\Windows\Fonts`拷贝字体文件到linux`/usr/share/fonts/truetype/windows-fonts`
 
 > 建立字体缓存
 
