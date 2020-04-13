@@ -1,0 +1,1 @@
+1. Login with administrator profile, click administration icon at the top right cornor
